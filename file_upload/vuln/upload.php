@@ -1,0 +1,1 @@
+<?php $uploadDir=__DIR__.'/uploads_vuln'; if(!is_dir($uploadDir)) mkdir($uploadDir,0755,true); if($_SERVER['REQUEST_METHOD']=='POST'&&isset($_FILES['file'])){ $fn=$_FILES['file']['name']; move_uploaded_file($_FILES['file']['tmp_name'],$uploadDir.'/'.$fn);} header('Location: list.php'); exit;

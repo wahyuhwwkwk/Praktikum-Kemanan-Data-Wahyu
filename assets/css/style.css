@@ -1,0 +1,34 @@
+/* assets/css/style.css - Surprise Neo Glass theme (mix) */
+:root{
+  --bg1:#041020;
+  --bg2:#0b1b2b;
+  --accent:#2ef3b3;
+  --accent2:#8a6bff;
+  --muted:#9fb2bf;
+  --card:#081220;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  background: radial-gradient(circle at 10% 10%, rgba(138,107,255,0.06), transparent), linear-gradient(180deg,var(--bg1),var(--bg2));
+  color:#dceff3; -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+}
+.bg-animated{position:fixed;inset:0;z-index:0;pointer-events:none;background:
+  radial-gradient(circle at 20% 20%, rgba(46,243,179,0.05), transparent 5%),
+  radial-gradient(circle at 85% 80%, rgba(138,107,255,0.03), transparent 8%);}
+.site-header{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:18px 36px;border-bottom:1px solid rgba(255,255,255,0.03);backdrop-filter: blur(6px);}
+.brand{display:flex;gap:14px;align-items:center}
+.brand .logo{width:56px;height:56px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg, rgba(106,92,255,0.16), rgba(46,243,179,0.06));color:var(--accent);font-weight:700;font-size:20px;box-shadow: 0 8px 30px rgba(2,6,23,0.6);}
+.container{position:relative;z-index:2;max-width:1100px;margin:28px auto;padding:20px}
+.intro-card{padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border:1px solid rgba(255,255,255,0.03);box-shadow: 0 6px 30px rgba(2,6,23,0.6); margin-bottom:18px;}
+.grid-portals{display:grid;grid-template-columns: repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:8px;}
+.portal-card{position:relative;padding:22px;border-radius:14px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));border:1px solid rgba(255,255,255,0.03);text-decoration:none;color:inherit;overflow:hidden;transition: transform .25s ease, box-shadow .25s ease;min-height:140px;display:flex;flex-direction:column;gap:10px;justify-content:center;}
+.portal-card .icon{font-size:34px;opacity:0.95;}
+.portal-card h3{margin:0;font-size:18px}
+.portal-card p{margin:0;color:var(--muted);font-size:13px}
+.portal-card.neon{box-shadow: 0 8px 40px rgba(6,8,22,0.6), inset 0 1px 0 rgba(255,255,255,0.02);}
+.portal-card:hover{ transform: translateY(-8px) scale(1.01); box-shadow: 0 18px 70px rgba(6,8,22,0.9); }
+.footer-notes{margin-top:26px;color:var(--muted);font-size:13px;text-align:center}
+@media (max-width:640px){.site-header{padding:12px 16px}.container{padding:12px}.brand h1{font-size:16px}}
